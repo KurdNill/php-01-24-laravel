@@ -24,7 +24,10 @@ class User extends Authenticatable
      */
     protected $fillable = [
         'name',
+        'lastname',
         'email',
+        'phone',
+        'birthdate',
         'password',
         'telegram_id',
     ];

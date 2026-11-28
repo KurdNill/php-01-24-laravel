@@ -202,5 +202,5 @@ return [
          */
 
         'store' => 'default',
-    ],
+    ]
 ];
