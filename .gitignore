@@ -24,7 +24,8 @@ app/Enums/OrderStatusEnum.php
 app/Enums/TransactionStatus.php
 app/Events/Admin
 app/Events/Users
-app/Http/Controllers/Admin
+app/Http/Controllers/Admin/ProductsController.php
+app/Http/Controllers/Admin/WishListController.php
 app/Http/Controllers/Ajax
 app/Http/Controllers/Api
 app/Http/Controllers/Callbacks
@@ -32,7 +33,9 @@ app/Http/Controllers/CartController.php
 app/Http/Controllers/CategoriesController.php
 app/Http/Controllers/CheckoutController.php
 app/Http/Controllers/ProductsController.php
-app/Http/Requests
+app/Http/Requests/Admin
+app/Http/Requests/Ajax
+app/Http/Requests/WishListRequest.php
 app/Http/Resources
 app/Listeners/Notifications/Users
 app/Models/Image.php
@@ -52,10 +55,9 @@ docker
 resources/scss
 resources/js/admin
 resources/js/payment
-resources/views/admin
+resources/views/admin/products
 resources/views/cart
 resources/views/checkout
-resources/views/layouts/admin.blade.php
 resources/views/payments
 resources/views/products
 routes/versions
