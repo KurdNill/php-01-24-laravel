@@ -15,13 +15,15 @@ use App\Http\Controllers\Callbacks\GoogleAuthController;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('home');
 });
-
 
 Auth::routes();
 
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::name('admin.')->prefix('admin')->middleware('role:admin|moderator')->group(function() {
+    Route::get('/', \App\Http\Controllers\Admin\DashboardController::class)->name('dashboard');
+    Route::resource('categories', \App\Http\Controllers\Admin\CategoriesController::class)->except('show');
+});
 
 //Route::name('cart.')->prefix('cart')->group(function() {
 //    Route::get('/', [\App\Http\Controllers\CartController::class, ]);
