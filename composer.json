@@ -7,8 +7,10 @@
     "require": {
         "php": "^8.1",
         "anayarojo/shoppingcart": "^4.2",
+        "appslabke/lara-izitoast": "^1.1",
         "guzzlehttp/guzzle": "^7.2",
         "illuminate/console": "v10.47.0",
+        "kyslik/column-sortable": "^8.0",
         "laravel/framework": "^10.10",
         "laravel/reverb": "@beta",
         "laravel/sanctum": "^3.3",
@@ -23,6 +25,7 @@
     "require-dev": {
         "barryvdh/laravel-ide-helper": "^3.1",
         "fakerphp/faker": "^1.9.1",
+        "laradumps/laradumps": "^4.6",
         "laravel/pint": "^1.0",
         "laravel/sail": "^1.18",
         "mockery/mockery": "^1.4.4",
