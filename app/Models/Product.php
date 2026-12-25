@@ -10,17 +10,18 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Support\Facades\Storage;
+use Kyslik\ColumnSortable\Sortable;
 
 
 class Product extends Model
 {
-    use HasFactory;
+    use HasFactory, Sortable;
 
     protected $fillable = ['slug', 'title', 'description', 'SKU', 'price', 'new_price', 'quantity', 'thumbnail'];
 
-    public $sortable = ['id', 'title', 'SKU', 'quantity', 'price', 'created_at', 'final_price'];
+    public $sortable = ['id', 'title', 'SKU', 'quantity', 'price', 'created_at', 'finalPrice'];
 
-    protected $with = ['weekly-discount'];
+//    protected $with = ['weekly-discount'];
 
     public function categories(): BelongsToMany
     {
@@ -64,10 +65,10 @@ class Product extends Model
 
     }*/
 
-    public function finalPrice()
+    public function finalPrice(): Attribute
     {
         return Attribute::get(function() {
-//            $price = $this->attributes['new_price'] && $this->attributes['new_price'] > 0 ? $this->attributes['new_price']
+//            $price = $this->attributes['new_price'] && $this->attributes['new_price'] > 0 ? $this->attributes['new_price'] : $this->attributes['price'];
 //            $wdRow = $this->weekly-discount;
         });
     }
